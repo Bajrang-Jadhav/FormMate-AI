@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FormMate AI</title>
+
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+
+<body>
+
+  <main class="app">
+
+    <!-- FormMate AI Brand Logo -->
+    <div class="brand-header">
+      <img src="assets/formmate-logo.svg" alt="FormMate AI" class="brand-logo">
+    </div>
+
+    <!-- Application Header -->
+    <!-- <header class="header">
+      <div class="logo">F</div>
+
+      <div>
+        <h1>FormMate AI</h1>
+        <p>Smart Student Profile</p>
+      </div>
+    </header> -->
+
+    <section class="activation-section">
+      <div class="activation-heading">
+        <strong>FormMate AI Assistant</strong>
+        <span class="inactive-badge">INACTIVE</span>
+      </div>
+
+      <p>
+        Activate FormMate AI when you want to scan and fill a form.
+      </p>
+
+      <button type="button" id="activate-formmate">
+        ⚡ Activate FormMate AI
+      </button>
+
+      <p id="activation-status" role="status">
+        AI is currently inactive.
+      </p>
+    </section>
+
+    <div class="notice">
+      Save your details once and reuse them when filling supported web forms.
+    </div>
+
+    <form id="profile-form">
+
+      <!-- BASIC INFORMATION -->
+      <section class="section">
+
+        <h2>Personal & Academic Information</h2>
+
+        <div class="grid">
+
+          <div class="field full">
+            <label>Full Name *</label>
+            <input id="fullName" type="text" placeholder="Enter full name" required>
+          </div>
+
+          <div class="field">
+            <label>Date of Birth</label>
+            <input id="dob" type="date">
+          </div>
+
+          <div class="field">
+            <label>Roll Number</label>
+            <input id="rollNumber" type="text" placeholder="Roll number">
+          </div>
+
+          <div class="field">
+            <label>PRN / Registration ID</label>
+            <input id="prn" type="text" placeholder="Enter PRN">
+          </div>
+
+          <div class="field full">
+            <label>College Name</label>
+            <input id="college" type="text" placeholder="College name">
+          </div>
+
+          <div class="field full">
+            <label>University Name</label>
+            <input id="university" type="text" placeholder="University name">
+          </div>
+
+          <div class="field">
+            <label>Department</label>
+            <input id="department" type="text" placeholder="Computer Science">
+          </div>
+
+          <div class="field">
+            <label>Course</label>
+            <input id="course" type="text" placeholder="B.Tech">
+          </div>
+
+          <div class="field">
+            <label>Academic Year</label>
+            <select id="year">
+              <option value="">Select Year</option>
+              <option>First Year</option>
+              <option>Second Year</option>
+              <option>Third Year</option>
+              <option>Fourth Year</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Semester</label>
+            <input id="semester" type="text" placeholder="e.g. 5">
+          </div>
+
+          <div class="field">
+            <label>Division</label>
+            <input id="division" type="text" placeholder="e.g. A">
+          </div>
+
+          <div class="field">
+            <label>Admission Year</label>
+            <input id="admissionYear" type="text" placeholder="2023">
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- SAVED CUSTOM INFORMATION PREVIEW -->
+      <section class="section">
+        <h2>Saved Custom Information</h2>
+        <p class="description">Custom fields saved below are also available to FormMate AI when matching form questions.
+        </p>
+        <div id="custom-information-preview" class="information-preview">No custom information saved yet.</div>
+      </section>
+
+      <!-- EMAIL ADDRESSES -->
+      <section class="section">
+
+        <h2>Email Addresses</h2>
+        <p class="description">
+          Add multiple email addresses and choose your primary email.
+        </p>
+
+        <div id="emails-list"></div>
+
+        <button type="button" id="add-email" class="add-button">
+          + Add Another Email
+        </button>
+
+      </section>
+
+
+      <!-- PHONE NUMBERS -->
+      <section class="section">
+
+        <h2>Phone Numbers</h2>
+        <p class="description">
+          Save multiple numbers and select a primary number.
+        </p>
+
+        <div id="phones-list"></div>
+
+        <button type="button" id="add-phone" class="add-button">
+          + Add Another Phone
+        </button>
+
+      </section>
+
+
+      <!-- CUSTOM FIELDS -->
+      <section class="section">
+
+        <h2>Custom Fields</h2>
+        <p class="description">
+          Create your own fields and add multiple values.
+        </p>
+
+        <div id="custom-fields-list"></div>
+
+        <button type="button" id="add-custom-field" class="add-button">
+          + Add Custom Field
+        </button>
+
+      </section>
+
+
+      <!-- ACTION BUTTONS -->
+      <div class="actions">
+
+        <button type="submit" id="save-button" class="save-button">
+          Save Profile
+        </button>
+
+        <button type="button" id="clear-button" class="clear-button">
+          Clear
+        </button>
+
+      </div>
+
+      <p id="status" role="status" aria-live="polite"></p>
+
+    </form>
+
+    <footer>
+      Your information is stored locally in your browser.
+    </footer>
+
+  </main>
+
+  <!-- Permanent Creator Credit -->
+  <footer class="creator-footer">
+    <span class="creator-label">Created & Developed by</span>
+
+    <a class="creator-name" href="https://www.linkedin.com/in/bajrang-jadhav-34b41a225/" target="_blank"
+      rel="noopener noreferrer" title="Visit Bajrang Jadhav's LinkedIn profile">
+      CRYPTIX
+      <span class="linkedin-icon">↗</span>
+    </a>
+
+    <span class="creator-brand">FormMate AI · v0.5.0</span>
+  </footer>
+
+</body>
+
+</html>
